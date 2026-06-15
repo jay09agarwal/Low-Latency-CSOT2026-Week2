@@ -1,0 +1,14 @@
+[
+{
+  "directory": "/Users/jayagarwal/Desktop/Jay/CSOT 2026/Low Latency/week2/build",
+  "command": "/usr/bin/c++  -I\"/Users/jayagarwal/Desktop/Jay/CSOT 2026/Low Latency/week2/include\" -O3 -DNDEBUG -std=c++20 -flto=thin -arch arm64 -Wall -Wextra -Wpedantic -Wshadow -Wnon-virtual-dtor -Wcast-align -Wunused -Woverloaded-virtual -Wnull-dereference -O3 -fno-omit-frame-pointer -march=native -o CMakeFiles/cache_sim_runner.dir/harness/main.cpp.o -c \"/Users/jayagarwal/Desktop/Jay/CSOT 2026/Low Latency/week2/harness/main.cpp\"",
+  "file": "/Users/jayagarwal/Desktop/Jay/CSOT 2026/Low Latency/week2/harness/main.cpp",
+  "output": "CMakeFiles/cache_sim_runner.dir/harness/main.cpp.o"
+},
+{
+  "directory": "/Users/jayagarwal/Desktop/Jay/CSOT 2026/Low Latency/week2/build",
+  "command": "/usr/bin/c++  -I\"/Users/jayagarwal/Desktop/Jay/CSOT 2026/Low Latency/week2/include\" -O3 -DNDEBUG -std=c++20 -flto=thin -arch arm64 -Wall -Wextra -Wpedantic -Wshadow -Wnon-virtual-dtor -Wcast-align -Wunused -Woverloaded-virtual -Wnull-dereference -O3 -fno-omit-frame-pointer -march=native -o CMakeFiles/cache_sim_runner.dir/cache_sim.cpp.o -c \"/Users/jayagarwal/Desktop/Jay/CSOT 2026/Low Latency/week2/cache_sim.cpp\"",
+  "file": "/Users/jayagarwal/Desktop/Jay/CSOT 2026/Low Latency/week2/cache_sim.cpp",
+  "output": "CMakeFiles/cache_sim_runner.dir/cache_sim.cpp.o"
+}
+]
